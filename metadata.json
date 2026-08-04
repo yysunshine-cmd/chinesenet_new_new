@@ -1,0 +1,6 @@
+{
+  "name": "多媒体聚合网站模板",
+  "description": "一款极致打磨、全响应式的精品多媒体内容分发与摄影艺术画廊门户系统，支持高容灾边缘退化设计。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
